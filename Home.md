@@ -8,7 +8,7 @@ This site's function is to display charts of environment and plant data, on task
 as well as a data input site for setting up organizations, experiments and tasks.
 This site keeps a clear separation between the Raspberry Pi firmware on the MARSFarm box, the MongoDB database, and this software.
 All communication between the box and this software is through the database.
-## Software
+## [Software](https://github.com/webbhm/MARSFarm-web_VX/wiki/Software)
 This is a web application written in Python using Flask and Blueprint.
 Future version of the MARSFarm server software
 This project explores creating a web server using Python, Flask, Blueprints and MongoDB.
