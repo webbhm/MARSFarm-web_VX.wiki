@@ -21,5 +21,4 @@ This is basically a combination of Business Process Modeling (BPM) and a Data Wa
 * [Create Trial](https://github.com/webbhm/MARSFarm-web_VX/wiki/Trial_Workflow)
 * [Create Recipe](https://github.com/webbhm/MARSFarm-web_VX/wiki/Recipe_Workflow)
 * [Create Plant List](https://github.com/webbhm/MARSFarm-web_VX/wiki/Plant_Workflow)
-* [Create Trial](https://github.com/webbhm/MARSFarm-web_VX/wiki/Login_Workflow)
 
